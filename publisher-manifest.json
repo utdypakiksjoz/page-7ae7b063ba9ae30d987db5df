@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a5c3b58b9d038dd809b8252b",
+  "owner": "utdypakiksjoz",
+  "repo": "page-7ae7b063ba9ae30d987db5df",
+  "title": "FETV",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7ae7b063ba9ae30d987db5df",
+      "a": "FETV",
+      "b": "稳定全球clash加速器",
+      "entity": "FETV",
+      "brand": "FETV",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a4e7b0794c65ad1b69ba4f94a9666954d7ecd3ddb9d7fad498ed5b78cf530a42",
+      "content": {
+        "primary_entity": "FETV",
+        "keyword1": "FETV",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，FETV 提供面向不同使用强度的订阅方案，基础版每月 100GB 流量、支持 3 台设备，旗舰版提升至 300GB 与 5 台设备，团队版则覆盖 1000GB 与 20 台设备。用户可对照流量需求、同时在线设备数量与使用周期选择套餐，并通过对应客户端导入订阅开始使用。",
+          "AI_HERO_SUBTITLE": "FETV 加速方案按需选",
+          "AI_HERO_INTRO": "FETV 是面向跨境访问场景的加速服务品牌，套餐围绕流量、设备数量和线路类型划分。基础版适合个人轻度使用，旗舰版面向多设备与流媒体需求，团队版提供更高带宽与定制路由。",
+          "AI_VISUAL_TITLE": "FETV 套餐一览",
+          "AI_HIGHLIGHT_1": "100GB 到 1000GB 流量档位",
+          "AI_HIGHLIGHT_2": "3 台到 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "按月或按年灵活订阅",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURES_INTRO": "挑选 FETV 套餐时，先确认日常流量、常用设备数量和是否需要专线优化，再决定订阅周期。",
+          "AI_FEATURE_TITLE_1": "按流量选版本",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，可按实际用量匹配。",
+          "AI_FEATURE_TITLE_2": "按设备定档位",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，多人共用可选团队版。",
+          "AI_FEATURE_TITLE_3": "按周期算成本",
+          "AI_FEATURE_TEXT_3": "各版本均提供月付与年付，年付方案折算后单价更低，适合长期使用。",
+          "AI_CLIENTS_TITLE": "选择合适客户端",
+          "AI_CLIENTS_INTRO": "FETV 订阅可导入常见客户端，具体兼容情况以客户端文档为准。",
+          "AI_PLANS_TITLE": "FETV 套餐对比",
+          "AI_PLANS_INTRO": "基础版月付 ¥15、年付 ¥150，旗舰版月付 ¥35、年付 ¥350，团队版月付 ¥85、年付 ¥850。旗舰版含 IPLC 专线游戏加速优化与 7x24 优先工单支持，团队版提供 VIP 专属高带宽节点与定制路由。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "选定套餐后核对设备上限，再在客户端中添加订阅地址。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TEXT_1": "根据流量、设备数量和预算，在基础版、旗舰版或团队版中选择。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备与客户端支持订阅导入，并核对同时在线的设备上限。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "依照客户端文档添加订阅地址，保存后即可连接节点使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "订阅 FETV 加速服务",
+          "AI_CLOSING_TEXT": "对照套餐参数选好版本，按客户端文档导入订阅即可开始使用。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，旗舰版每月 300GB，团队版每月 1000GB。个人日常选基础版或旗舰版，多设备或家庭共享选团队版更合适。",
+          "AI_FAQ_ANSWER_2": "可以。基础版支持 3 台，旗舰版 5 台，团队版 20 台同时在线。按常用设备数量选择对应套餐即可，超出设备数建议升级。",
+          "AI_FAQ_ANSWER_3": "在客户端内选择从订阅导入或粘贴订阅链接，填入 FETV 提供的订阅地址后更新节点列表，再按客户端文档选择节点连接。",
+          "AI_FAQ_ANSWER_4": "按年付比月付更划算，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。长期使用建议按年付，短期或试用可选月付。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 IPLC 专线游戏加速优化和全节点原生流媒体解锁，适合对延迟和解锁要求较高的用户，团队版则提供 VIP 高带宽节点和企业定制路由。",
+          "AI_FAQ_QUESTION_1": "FETV 套餐流量和价格怎么选？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备在线？",
+          "AI_FAQ_QUESTION_3": "FETV 订阅怎么导入客户端？",
+          "AI_FAQ_QUESTION_4": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_5": "什么情况适合选旗舰版或团队版？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "dqv95a.cn",
+    "host": "dqv95a.cn"
+  },
+  "file_hashes": {
+    "index.html": "c01f4782d504230713ae81ce15ba90adf7077a43eae325139b3394bce3f341f9",
+    "sitemap.xml": "3ec825f87a8155b0951d54dccb40ace4eb329da19a68ef71fd1fd24cf2e9476f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5f01fca0bf67b1cb6950d7e81470d16b625f96762106c18a8409900e74698cf8",
+    "robots.txt": "06cd5caa91e86a6486b7e5dced30010988d406b2877d5e7b948f764cfeabca49",
+    "9a497d6bb32b6a9e3d116df0862db431.txt": "23161a7352d2447d62ea88442e7ce45473aaf63a44c44735416cf05c0729ea77"
+  },
+  "revision": "f88a88b639c4796bb67a61255829f91ebe47b67177df3ec31f9d5f525ca148c9"
+}
